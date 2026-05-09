@@ -1,0 +1,25 @@
+# Blender autosaves & backups
+*.blend1
+*.blend2
+*.blend@
+*.blend.bak
+
+# Substance / Photoshop temp
+*.psd~
+*.tmp
+
+# Build / export artifacts (use GitHub Releases instead)
+exports/
+*.zip
+*.7z
+*.tpac
+
+# Large binaries — uncomment if not using Git LFS:
+# *.tga
+# *.png
+# *.exr
+# *.fbx
+
+# OS
+Thumbs.db
+.DS_Store
